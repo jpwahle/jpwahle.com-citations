@@ -1,5 +1,5 @@
 {
-  "total": 1481,
+  "total": 1484,
   "h_index": 22,
   "i10_index": 32,
   "year_graph": [
@@ -21,11 +21,11 @@
     },
     {
       "year": 2025,
-      "citations": 400
+      "citations": 402
     },
     {
       "year": 2026,
-      "citations": 725
+      "citations": 727
     }
   ]
 }
